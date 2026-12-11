@@ -1,847 +1,302 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ankith Amachur | Python Full Stack Developer</title>
-
-    <meta name="description"
-          content="Portfolio of Ankith Amachur, aspiring Python Full Stack Developer skilled in Python, Django, SQL and web development.">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
-
-    <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ankith Amachur | Python Developer - Django, REST APIs &amp; SQL</title>
+<meta name="description" content="Portfolio of Ankith Amachur, Python Developer in Bengaluru. Django, REST APIs and SQL. Live food-ordering app with Razorpay payment verification. Open to full-time roles.">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:title" content="Ankith Amachur | Python Developer">
+<meta property="og:description" content="Django, REST APIs and SQL. Live food-ordering app with Razorpay payment verification.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ankith Amachur","jobTitle":"Python Developer","email":"mailto:ankithamachoor2003@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressRegion":"Karnataka","addressCountry":"IN"},"alumniOf":"Vivekananda College of Engineering and Technology, Puttur","sameAs":["https://github.com/ankithamachur31","https://www.linkedin.com/in/ankith-amachur-7a9918220/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-    <!-- NAVBAR -->
-    <header class="header">
-        <nav class="navbar container">
+<header class="top">
+  <nav class="wrap bar" aria-label="Main">
+    <a class="brand" href="#home">ankith<span>.py</span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <ul class="menu" id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#journey">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a class="pill" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-            <a href="#home" class="logo">
-                Ankith<span>.</span>
-            </a>
+<main id="main">
 
-            <button class="menu-toggle" id="menu-toggle"
-                    aria-label="Toggle navigation"
-                    aria-expanded="false">
-                <i class="fas fa-bars"></i>
-            </button>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="status"><span class="dot" aria-hidden="true"></span>Open to full-time roles in Bengaluru</p>
+      <h1>Hi, I'm <span class="grad">Ankith Amachur</span>.</h1>
+      <p class="typed-line">I'm a <span class="typed" id="typed" aria-live="off">Python developer</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="sub">
+        I build web apps with Django, REST APIs and SQL, and put them online.
+        My food-ordering app takes Razorpay payments, verifies them on the server
+        and answers menu questions with Gemini.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn ghost" href="assets/Ankith_Amachur_Python_Developer.pdf" target="_blank" rel="noopener">Download resume</a>
+      </div>
+      <ul class="social">
+        <li><a href="https://github.com/ankithamachur31" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/ankith-amachur-7a9918220/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:ankithamachoor2003@gmail.com">Email</a></li>
+      </ul>
+    </div>
 
-            <ul class="nav-links" id="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact" class="nav-contact">Contact Me</a></li>
-            </ul>
-
-        </nav>
-    </header>
-
-
-    <!-- HERO SECTION -->
-    <section class="hero" id="home">
-
-        <div class="hero-shape shape-one"></div>
-        <div class="hero-shape shape-two"></div>
-
-        <div class="container hero-container">
-
-            <div class="hero-content">
-
-                <div class="availability">
-                    <span class="availability-dot"></span>
-                    Open to Entry-Level Opportunities
-                </div>
-
-                <p class="hero-greeting">Hello, I'm</p>
-
-                <h1>
-                    Ankith <span>Amachur</span>
-                </h1>
-
-                <h2>
-                    Aspiring <span class="typing-text">Python Developer</span>
-                </h2>
-
-                <p class="hero-description">
-                    A Computer Science Engineering graduate passionate
-                    about building practical web applications and
-                    solving real-world problems through technology.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#projects" class="btn btn-primary">
-                        Explore My Work
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-
-                    <a href="assets/Ankith%20Amachur%20Python%20Resume.pdf"
-                       class="btn btn-outline"
-                       target="_blank"
-                       rel="noopener">
-                        <i class="fas fa-download"></i>
-                        Download Resume
-                    </a>
-
-                </div>
-
-                <div class="social-links">
-
-                    <a href="https://github.com/ankithamachur31"
-                       target="_blank"
-                       rel="noopener"
-                       aria-label="GitHub">
-                        <i class="fab fa-github"></i>
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/ankith-amachur-7a9918220/"
-                       target="_blank"
-                       rel="noopener"
-                       aria-label="LinkedIn">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
-
-                    <a href="mailto:ankithamachoor2003@gmail.com"
-                       aria-label="Email">
-                        <i class="fas fa-envelope"></i>
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <!-- DEVELOPER CODE CARD -->
-            <div class="hero-visual">
-
-                <div class="code-card">
-
-                    <div class="code-header">
-
-                        <div class="window-dots">
-                            <span></span>
-                            <span></span>
-                            <span></span>
-                        </div>
-
-                        <p>developer.py</p>
-
-                    </div>
-
-                    <div class="code-content">
-
-                        <p>
-                            <span class="code-purple">class</span>
-                            <span class="code-yellow">Developer</span>:
-                        </p>
-
-                        <p class="indent">
-                            name = <span class="code-green">"Ankith Amachur"</span>
-                        </p>
-
-                        <p class="indent">
-                            role = <span class="code-green">"Python Developer"</span>
-                        </p>
-
-                        <p class="indent">
-                            skills = [
-                        </p>
-
-                        <p class="indent double">
-                            <span class="code-green">"Python"</span>,
-                            <span class="code-green">"Django"</span>,
-                        </p>
-
-                        <p class="indent double">
-                            <span class="code-green">"SQL"</span>,
-                            <span class="code-green">"JavaScript"</span>
-                        </p>
-
-                        <p class="indent">]</p>
-
-                        <br>
-
-                        <p class="indent">
-                            <span class="code-purple">def</span>
-                            <span class="code-yellow">build</span>(self):
-                        </p>
-
-                        <p class="indent double">
-                            <span class="code-purple">return</span>
-                            <span class="code-green">"Something Amazing!"</span>
-                        </p>
-
-                    </div>
-
-                    <div class="code-footer">
-                        <span><i class="fas fa-circle"></i> Python</span>
-                        <span>UTF-8</span>
-                    </div>
-
-                </div>
-
-                <div class="floating-card floating-python">
-                    <i class="fab fa-python"></i>
-                    <span>Python</span>
-                </div>
-
-                <div class="floating-card floating-django">
-                    <i class="fas fa-code"></i>
-                    <span>Django</span>
-                </div>
-
-            </div>
-
+    <!-- EDITOR -->
+    <div class="editor" role="group" aria-label="Code editor showing Ankith's details">
+      <div class="editor-top">
+        <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div class="tabs" role="tablist" aria-label="Files">
+          <button role="tab" id="t-about" aria-selected="true" aria-controls="p-about" class="tab">about.py</button>
+          <button role="tab" id="t-skills" aria-selected="false" aria-controls="p-skills" class="tab" tabindex="-1">skills.py</button>
+          <button role="tab" id="t-projects" aria-selected="false" aria-controls="p-projects" class="tab" tabindex="-1">projects.py</button>
         </div>
+      </div>
 
-        <a href="#about" class="scroll-down">
-            <span>Scroll to explore</span>
-            <i class="fas fa-arrow-down"></i>
-        </a>
+<pre class="code panel" id="p-about" role="tabpanel" aria-labelledby="t-about"><code><span class="k">class</span> <span class="c">Developer</span>:
+    name      = <span class="s">"Ankith Amachur"</span>
+    role      = <span class="s">"Python Developer"</span>
+    city      = <span class="s">"Bengaluru, Karnataka"</span>
+    degree    = <span class="s">"B.E. Computer Science, CGPA 8.26"</span>
+    focus     = [<span class="s">"Django"</span>, <span class="s">"REST APIs"</span>, <span class="s">"SQL"</span>]
+    internship = <span class="s">"540 hours, NASSCOM"</span>
+    open_to   = <span class="s">"full-time roles"</span>
 
-    </section>
+    <span class="k">def</span> <span class="f">contact</span>(self):
+        <span class="k">return</span> <span class="s">"ankithamachoor2003@gmail.com"</span></code></pre>
 
+<pre class="code panel" id="p-skills" role="tabpanel" aria-labelledby="t-skills" hidden><code>skills = {
+    <span class="s">"backend"</span>:   [<span class="s">"Python"</span>, <span class="s">"Django"</span>, <span class="s">"REST APIs"</span>, <span class="s">"OOP"</span>],
+    <span class="s">"database"</span>:  [<span class="s">"SQL"</span>, <span class="s">"MySQL"</span>, <span class="s">"PostgreSQL"</span>, <span class="s">"SQLite"</span>],
+    <span class="s">"frontend"</span>:  [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>],
+    <span class="s">"tools"</span>:     [<span class="s">"Git"</span>, <span class="s">"GitHub"</span>, <span class="s">"PythonAnywhere"</span>],
+}</code></pre>
 
-    <!-- ABOUT SECTION -->
-    <section class="section about-section" id="about">
+<pre class="code panel" id="p-projects" role="tabpanel" aria-labelledby="t-projects" hidden><code>projects = [
+    {
+        <span class="s">"name"</span>:  <span class="s">"FlavorFlow"</span>,
+        <span class="s">"stack"</span>: [<span class="s">"Django"</span>, <span class="s">"Razorpay"</span>, <span class="s">"Gemini API"</span>],
+        <span class="s">"live"</span>:  <span class="k">True</span>,
+    },
+    { <span class="s">"name"</span>: <span class="s">"Chitthajna"</span>,  <span class="s">"stack"</span>: [<span class="s">"Flutter"</span>, <span class="s">"Supabase"</span>] },
+    { <span class="s">"name"</span>: <span class="s">"Furniture shop"</span>, <span class="s">"stack"</span>: [<span class="s">"MySQL"</span>] },
+]</code></pre>
 
-        <div class="container">
+      <div class="editor-bar"><span>Python 3</span><span>UTF-8</span><span>Bengaluru</span></div>
+    </div>
+  </div>
+</section>
 
-            <div class="section-heading">
-                <span class="section-tag">GET TO KNOW ME</span>
-                <h2>About <span>Me</span></h2>
-                <p>A little introduction about my journey in technology.</p>
-            </div>
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <div class="about">
+      <div class="about-text">
+        <p class="big">I like turning an idea into a working app that people can open in a browser.</p>
+        <p>
+          I'm a Computer Science and Engineering graduate (2025). I work mostly in Python and Django,
+          connect apps to services like Razorpay, Twilio and Gemini, and design the SQL databases behind them.
+        </p>
+        <p>
+          I finished a 540-hour NASSCOM internship in web application development and monitoring.
+          I'm now training in Python Full Stack Development with Generative AI at KodNest, Bangalore,
+          and I'm looking for my first full-time developer role.
+        </p>
+      </div>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Bengaluru, Karnataka</dd></div>
+        <div><dt>Degree</dt><dd>B.E. Computer Science, 2025</dd></div>
+        <div><dt>CGPA</dt><dd>8.26 / 10</dd></div>
+        <div><dt>Looking for</dt><dd>Python Developer or Python Full Stack Developer</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
 
-            <div class="about-grid">
+<!-- PROJECTS -->
+<section class="sec alt" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
 
-                <div class="about-text">
+    <article class="proj feature">
+      <div class="proj-art art-a" aria-hidden="true"><span>FlavorFlow</span></div>
+      <div class="proj-body">
+        <h3>FlavorFlow</h3>
+        <p class="kind">Food ordering and delivery web application</p>
+        <ul>
+          <li>Customer and admin roles, restaurant and menu management, search, cart and order history.</li>
+          <li>Razorpay payments with server-side signature verification.</li>
+          <li>Gemini-powered assistant that answers from dish names and prices stored in the database.</li>
+          <li>Deployed on PythonAnywhere, with API credentials kept in environment variables.</li>
+        </ul>
+        <p class="tags"><span>Python</span><span>Django</span><span>SQLite</span><span>Razorpay</span><span>Gemini API</span></p>
+        <a class="btn primary" href="https://ankithh.pythonanywhere.com" target="_blank" rel="noopener">Open the live app</a>
+      </div>
+    </article>
 
-                    <h3>Building ideas into practical applications.</h3>
-
-                    <p>
-                        I'm a Computer Science Engineering graduate
-                        with a strong foundation in Python, Django,
-                        SQL and web development.
-                    </p>
-
-                    <p>
-                        I enjoy developing web applications,
-                        integrating APIs and working with databases
-                        to create useful solutions.
-                    </p>
-
-                    <p>
-                        Currently, I'm pursuing Python Full Stack
-                        Development with Generative AI training at
-                        KodNest, Bangalore, while continuously
-                        improving my development skills.
-                    </p>
-
-                    <p>
-                        I'm looking forward to starting my professional
-                        journey as a Python Developer or Python
-                        Full Stack Developer.
-                    </p>
-
-                    <a href="#contact" class="text-link">
-                        Let's connect
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
-
-                </div>
-
-
-                <div class="about-cards">
-
-                    <div class="info-card card-purple">
-                        <i class="fas fa-graduation-cap"></i>
-                        <h4>Education</h4>
-                        <p>B.E. Computer Science Engineering</p>
-                    </div>
-
-                    <div class="info-card card-orange">
-                        <i class="fas fa-laptop-code"></i>
-                        <h4>Specialization</h4>
-                        <p>Python Full Stack Development</p>
-                    </div>
-
-                    <div class="info-card card-blue">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <h4>Location</h4>
-                        <p>Kodagu, Karnataka, India</p>
-                    </div>
-
-                    <div class="info-card card-pink">
-                        <i class="fas fa-rocket"></i>
-                        <h4>Career Goal</h4>
-                        <p>Python Developer</p>
-                    </div>
-
-                </div>
-
-            </div>
-
+    <div class="proj-row">
+      <article class="proj small">
+        <div class="proj-art art-b" aria-hidden="true"><span>Chitthajna</span></div>
+        <div class="proj-body">
+          <h3>Chitthajna</h3>
+          <p class="kind">Intent-based real-time chat application</p>
+          <ul>
+            <li>Real-time chat with authentication, role-based access control and NLP-based intent recognition.</li>
+            <li>REST APIs and Twilio notifications, using JSON request and response workflows.</li>
+          </ul>
+          <p class="tags"><span>Flutter</span><span>Supabase</span><span>REST APIs</span><span>Twilio</span></p>
         </div>
+      </article>
 
-    </section>
-
-
-    <!-- SKILLS SECTION -->
-    <section class="section skills-section" id="skills">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <span class="section-tag">WHAT I WORK WITH</span>
-                <h2>Technical <span>Skills</span></h2>
-                <p>Technologies and tools I use to build applications.</p>
-            </div>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <div class="skill-icon skill-purple">
-                        <i class="fab fa-python"></i>
-                    </div>
-                    <h3>Python</h3>
-                    <p>Programming & OOP</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon skill-green">
-                        <i class="fas fa-server"></i>
-                    </div>
-                    <h3>Django</h3>
-                    <p>Web Development</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon skill-orange">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>SQL</h3>
-                    <p>Database Management</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon skill-blue">
-                        <i class="fab fa-html5"></i>
-                    </div>
-                    <h3>HTML & CSS</h3>
-                    <p>Frontend Development</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon skill-yellow">
-                        <i class="fab fa-js"></i>
-                    </div>
-                    <h3>JavaScript</h3>
-                    <p>Frontend Programming</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon skill-pink">
-                        <i class="fas fa-cloud"></i>
-                    </div>
-                    <h3>REST APIs</h3>
-                    <p>API Integration</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon skill-dark">
-                        <i class="fab fa-git-alt"></i>
-                    </div>
-                    <h3>Git & GitHub</h3>
-                    <p>Version Control</p>
-                </div>
-
-                <div class="skill-card">
-                    <div class="skill-icon skill-teal">
-                        <i class="fas fa-table"></i>
-                    </div>
-                    <h3>Databases</h3>
-                    <p>MySQL, SQLite, PostgreSQL</p>
-                </div>
-
-            </div>
-
+      <article class="proj small">
+        <div class="proj-art art-c" aria-hidden="true"><span>Furniture shop</span></div>
+        <div class="proj-body">
+          <h3>E-commerce furniture platform</h3>
+          <p class="kind">Database-driven online shop</p>
+          <ul>
+            <li>Normalized MySQL database for products, customers and orders, with a web interface and user authentication.</li>
+            <li>SQL CRUD operations, joins and filtering for the catalogue and order management.</li>
+          </ul>
+          <p class="tags"><span>MySQL</span><span>HTML</span><span>CSS</span></p>
         </div>
-
-    </section>
-
-
-    <!-- PROJECTS SECTION -->
-    <section class="section projects-section" id="projects">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <span class="section-tag">WHAT I'VE BUILT</span>
-                <h2>Featured <span>Projects</span></h2>
-                <p>Practical applications developed using different technologies.</p>
-            </div>
-
-            <div class="projects-grid">
-
-                <!-- FLAVORFLOW -->
-
-                <article class="project-card">
-
-                    <div class="project-top project-purple">
-
-                        <div class="project-icon">
-                            <i class="fas fa-utensils"></i>
-                        </div>
-
-                        <span class="project-number">01</span>
-
-                    </div>
-
-                    <div class="project-body">
-
-                        <span class="project-category">WEB APPLICATION</span>
-
-                        <h3>FlavorFlow</h3>
-
-                        <p class="project-subtitle">
-                            Food Ordering and Delivery Platform
-                        </p>
-
-                        <p class="project-description">
-                            A Django-based food ordering platform
-                            featuring customer and admin roles,
-                            restaurant and menu management, cart,
-                            order history and payment integration.
-                        </p>
-
-                        <ul class="project-highlights">
-                            <li>Razorpay payment integration</li>
-                            <li>Gemini-powered dish assistant</li>
-                            <li>Server-side payment verification</li>
-                        </ul>
-
-                        <div class="tech-tags">
-                            <span>Python</span>
-                            <span>Django</span>
-                            <span>SQLite</span>
-                            <span>Razorpay</span>
-                            <span>Gemini API</span>
-                        </div>
-
-                        <a href="https://ankithh.pythonanywhere.com"
-                           target="_blank"
-                           rel="noopener"
-                           class="project-link">
-                            Live Demo
-                            <i class="fas fa-arrow-up-right-from-square"></i>
-                        </a>
-
-                    </div>
-
-                </article>
-
-
-                <!-- CHITTHAJNA -->
-
-                <article class="project-card">
-
-                    <div class="project-top project-orange">
-
-                        <div class="project-icon">
-                            <i class="fas fa-comments"></i>
-                        </div>
-
-                        <span class="project-number">02</span>
-
-                    </div>
-
-                    <div class="project-body">
-
-                        <span class="project-category">MOBILE APPLICATION</span>
-
-                        <h3>Chitthajna</h3>
-
-                        <p class="project-subtitle">
-                            Intent-Based Real-Time Chat Application
-                        </p>
-
-                        <p class="project-description">
-                            A real-time chat application featuring
-                            authentication, role-based access control
-                            and NLP-based intent recognition.
-                        </p>
-
-                        <ul class="project-highlights">
-                            <li>Real-time messaging</li>
-                            <li>NLP-based intent recognition</li>
-                            <li>Twilio notification integration</li>
-                        </ul>
-
-                        <div class="tech-tags">
-                            <span>Flutter</span>
-                            <span>Supabase</span>
-                            <span>REST APIs</span>
-                            <span>Twilio</span>
-                        </div>
-
-                        <span class="project-status">
-                            <i class="fas fa-code"></i>
-                            Academic Project
-                        </span>
-
-                    </div>
-
-                </article>
-
-
-                <!-- E-COMMERCE -->
-
-                <article class="project-card">
-
-                    <div class="project-top project-blue">
-
-                        <div class="project-icon">
-                            <i class="fas fa-couch"></i>
-                        </div>
-
-                        <span class="project-number">03</span>
-
-                    </div>
-
-                    <div class="project-body">
-
-                        <span class="project-category">DATABASE PROJECT</span>
-
-                        <h3>E-Commerce Furniture Platform</h3>
-
-                        <p class="project-subtitle">
-                            Furniture Shopping Platform
-                        </p>
-
-                        <p class="project-description">
-                            An e-commerce furniture platform with
-                            user authentication and a normalized
-                            database for products, customers and orders.
-                        </p>
-
-                        <ul class="project-highlights">
-                            <li>Normalized database design</li>
-                            <li>SQL CRUD operations</li>
-                            <li>Joins and data filtering</li>
-                        </ul>
-
-                        <div class="tech-tags">
-                            <span>MySQL</span>
-                            <span>HTML</span>
-                            <span>CSS</span>
-                        </div>
-
-                        <span class="project-status">
-                            <i class="fas fa-code"></i>
-                            Academic Project
-                        </span>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- EXPERIENCE AND TRAINING -->
-    <section class="section experience-section" id="experience">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <span class="section-tag">MY JOURNEY</span>
-                <h2>Training & <span>Experience</span></h2>
-                <p>My learning journey and professional exposure.</p>
-            </div>
-
-            <div class="timeline">
-
-                <div class="timeline-item">
-
-                    <div class="timeline-dot purple-dot"></div>
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-date">
-                            March 2026 – Present
-                        </span>
-
-                        <h3>Python Full Stack Development with Generative AI</h3>
-
-                        <h4>KodNest, Bangalore</h4>
-
-                        <p>
-                            Building practical skills in Python,
-                            object-oriented programming, SQL,
-                            database operations and Git/GitHub
-                            through hands-on exercises.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <div class="timeline-item">
-
-                    <div class="timeline-dot orange-dot"></div>
-
-                    <div class="timeline-content">
-
-                        <span class="timeline-date">
-                            March 2025
-                        </span>
-
-                        <h3>Application Developer Intern</h3>
-
-                        <h4>NASSCOM / Skill India (PMKVY Level 5) – VCET</h4>
-
-                        <p>
-                            Completed a 540-hour structured internship
-                            covering web application development,
-                            REST API integration and application
-                            monitoring tools such as New Relic and Datadog.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- EDUCATION -->
-    <section class="section education-section" id="education">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <span class="section-tag">ACADEMIC BACKGROUND</span>
-                <h2>My <span>Education</span></h2>
-            </div>
-
-            <div class="education-grid">
-
-                <div class="education-card">
-
-                    <div class="education-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-
-                    <span class="education-year">2021 – 2025</span>
-
-                    <h3>B.E. Computer Science and Engineering</h3>
-
-                    <p>
-                        Vivekananda College of Engineering and Technology,
-                        Puttur
-                    </p>
-
-                    <span class="education-score">CGPA: 8.26 / 10</span>
-
-                </div>
-
-
-                <div class="education-card">
-
-                    <div class="education-icon education-orange">
-                        <i class="fas fa-book-open"></i>
-                    </div>
-
-                    <span class="education-year">2021</span>
-
-                    <h3>PUC – Science</h3>
-
-                    <p>
-                        Rotary PU College, Mithadka, Sullia, D.K.
-                    </p>
-
-                    <span class="education-score">85.83%</span>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CERTIFICATIONS AND ACHIEVEMENTS -->
-    <section class="section achievements-section">
-
-        <div class="container">
-
-            <div class="section-heading">
-                <span class="section-tag">MILESTONES</span>
-                <h2>Certifications & <span>Achievements</span></h2>
-            </div>
-
-            <div class="achievement-grid">
-
-                <div class="achievement-card">
-
-                    <i class="fas fa-certificate"></i>
-
-                    <div>
-                        <h3>Web & Mobile Application Developer</h3>
-                        <p>NASSCOM – 540 Hours</p>
-                    </div>
-
-                </div>
-
-
-                <div class="achievement-card">
-
-                    <i class="fas fa-award"></i>
-
-                    <div>
-                        <h3>AI For Everyone</h3>
-                        <p>Coursera</p>
-                    </div>
-
-                </div>
-
-
-                <div class="achievement-card">
-
-                    <i class="fas fa-trophy"></i>
-
-                    <div>
-                        <h3>2nd Place – Intra-College Hackathon 2024</h3>
-                        <p>Developed an NLP-based Academic Q&A Chatbot.</p>
-                    </div>
-
-                </div>
-
-
-                <div class="achievement-card">
-
-                    <i class="fas fa-users"></i>
-
-                    <div>
-                        <h3>Class Representative</h3>
-                        <p>Coordinated communication between students and faculty.</p>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section class="section contact-section" id="contact">
-
-        <div class="container">
-
-            <div class="contact-box">
-
-                <div class="contact-content">
-
-                    <span class="section-tag">GET IN TOUCH</span>
-
-                    <h2>Let's Build Something <span>Amazing!</span></h2>
-
-                    <p>
-                        I'm open to entry-level opportunities,
-                        collaborations and connecting with people
-                        in the tech community.
-                    </p>
-
-                    <a href="mailto:ankithamachoor2003@gmail.com"
-                       class="btn btn-light">
-                        <i class="fas fa-envelope"></i>
-                        Get In Touch
-                    </a>
-
-                </div>
-
-                <div class="contact-decoration">
-                    <i class="fas fa-paper-plane"></i>
-                </div>
-
-            </div>
-
-            <div class="contact-details">
-
-                <a href="mailto:ankithamachoor2003@gmail.com">
-                    <i class="fas fa-envelope"></i>
-                    ankithamachoor2003@gmail.com
-                </a>
-
-                <a href="tel:+918123050031">
-                    <i class="fas fa-phone"></i>
-                    +91 8123050031
-                </a>
-
-                <span>
-                    <i class="fas fa-map-marker-alt"></i>
-                    Kodagu, Karnataka, India
-                </span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <div class="container footer-container">
-
-            <a href="#home" class="logo">
-                Ankith<span>.</span>
-            </a>
-
-            <p>
-                Designed & Developed by Ankith Amachur
-            </p>
-
-            <p class="copyright">
-                © <span id="year"></span> Ankith Amachur. All rights reserved.
-            </p>
-
-        </div>
-
-    </footer>
-
-
-    <!-- JAVASCRIPT -->
-    <script src="script.js"></script>
-
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      <div class="skill">
+        <h3><i class="sw sw1"></i>Backend development</h3>
+        <p>Python, Django, REST API Integration, JSON, Object-Oriented Programming (OOP), Third-Party API Integration, Payment Gateway Integration, Role-Based Access Control, Authentication</p>
+      </div>
+      <div class="skill">
+        <h3><i class="sw sw2"></i>Databases</h3>
+        <p>SQL, MySQL, PostgreSQL, SQLite, Database Design, Normalization, CRUD Operations, Joins, Filtering, DBMS</p>
+      </div>
+      <div class="skill">
+        <h3><i class="sw sw3"></i>Frontend and mobile</h3>
+        <p>HTML, CSS, JavaScript, Flutter</p>
+      </div>
+      <div class="skill">
+        <h3><i class="sw sw4"></i>Tools, deployment and monitoring</h3>
+        <p>Git, GitHub, VS Code, PythonAnywhere, Environment Variables, Supabase, Twilio, Razorpay, Gemini API, New Relic (exposure), Datadog (exposure)</p>
+      </div>
+      <div class="skill">
+        <h3><i class="sw sw5"></i>Computer science and professional</h3>
+        <p>Data Structures, Problem Solving, Team Coordination, Communication</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section class="sec alt" id="journey">
+  <div class="wrap">
+    <h2>Experience and training</h2>
+    <ol class="timeline">
+      <li>
+        <time>March 2026 to now</time>
+        <h3>Python Full Stack Development with Generative AI</h3>
+        <p class="where">KodNest, Bangalore</p>
+        <p>Hands-on practice in Python, OOP and SQL, with MySQL CRUD operations, joins and filtering, and Git and GitHub workflows.</p>
+      </li>
+      <li>
+        <time>March 2025</time>
+        <h3>Application Developer Intern, Web and Monitoring Systems</h3>
+        <p class="where">NASSCOM / Skill India (PMKVY Level 5), VCET, Puttur</p>
+        <p>A 540-hour structured internship in web application development and application monitoring. Worked with REST API integration and saw New Relic and Datadog in use.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="sec" id="education">
+  <div class="wrap">
+    <h2>Education and achievements</h2>
+    <div class="edu-grid">
+      <div class="card">
+        <time>2021 to 2025</time>
+        <h3>B.E., Computer Science and Engineering</h3>
+        <p>Vivekananda College of Engineering and Technology, Puttur</p>
+        <p class="score">CGPA 8.26 / 10</p>
+      </div>
+      <div class="card">
+        <time>2021</time>
+        <h3>PUC, Science</h3>
+        <p>Rotary PU College, Mithadka, Sullia, D.K.</p>
+        <p class="score">85.83%</p>
+      </div>
+      <div class="card">
+        <h3>Certifications</h3>
+        <ul>
+          <li>Web and Mobile Application Developer (540 hours), NASSCOM</li>
+          <li>AI For Everyone, Coursera</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Achievements</h3>
+        <ul>
+          <li>Second place, intra-college Hackathon 2024, for an NLP-based academic Q&amp;A chatbot.</li>
+          <li>Class Representative in the final year, coordinating between students and faculty.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="contact-box">
+      <h2>Hiring a Python or Django developer?</h2>
+      <p>I'm based in Bengaluru and available for full-time roles. Send me an email and I'll reply.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:ankithamachoor2003@gmail.com">Email me</a>
+        <button class="btn ghost" type="button" id="copy" data-email="ankithamachoor2003@gmail.com">Copy email address</button>
+      </div>
+      <p class="live" id="copied" role="status" aria-live="polite"></p>
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/in/ankith-amachur-7a9918220/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/ankithamachur31" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="tel:+918123050031">+91 8123050031</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Designed and built by Ankith Amachur, <span id="year"></span></p>
+    <a href="#home">Back to top</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

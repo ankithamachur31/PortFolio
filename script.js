@@ -1,122 +1,84 @@
-
-// ==============================
-// MOBILE NAVIGATION
-// ==============================
-
-const menuToggle = document.getElementById("menu-toggle");
-const navLinks = document.getElementById("nav-links");
-
-menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("show");
-
-    menuToggle.setAttribute("aria-expanded", isOpen);
-
-    menuToggle.innerHTML = isOpen
-        ? '<i class="fas fa-times"></i>'
-        : '<i class="fas fa-bars"></i>';
-});
-
-// Close menu after clicking a navigation link
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-    link.addEventListener("click", () => {
-        navLinks.classList.remove("show");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+// Mobile menu
+(function () {
+    var b = document.getElementById("burger"), m = document.getElementById("menu");
+    b.addEventListener("click", function () {
+        var open = m.classList.toggle("open");
+        b.setAttribute("aria-expanded", open);
     });
-});
+    m.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") { m.classList.remove("open"); b.setAttribute("aria-expanded", "false"); }
+    });
+})();
 
-
-// ==============================
-// TYPING ANIMATION
-// ==============================
-
-const typingElement = document.querySelector(".typing-text");
-
-const roles = [
-    "Python Developer",
-    "Django Developer",
-    "Full Stack Developer"
-];
-
-let roleIndex = 0;
-let characterIndex = 0;
-let deleting = false;
-
-function typeEffect() {
-
-    const currentRole = roles[roleIndex];
-
-    if (!deleting) {
-
-        typingElement.textContent =
-            currentRole.substring(0, characterIndex + 1);
-
-        characterIndex++;
-
-        if (characterIndex === currentRole.length) {
-            deleting = true;
-            setTimeout(typeEffect, 1500);
-            return;
-        }
-
-    } else {
-
-        typingElement.textContent =
-            currentRole.substring(0, characterIndex - 1);
-
-        characterIndex--;
-
-        if (characterIndex === 0) {
-            deleting = false;
-            roleIndex = (roleIndex + 1) % roles.length;
-        }
-
+// Editor tabs
+(function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+    function select(t) {
+        tabs.forEach(function (x) {
+            var on = x === t;
+            x.setAttribute("aria-selected", on);
+            x.tabIndex = on ? 0 : -1;
+            document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+        });
+        t.focus();
     }
-
-    setTimeout(typeEffect, deleting ? 45 : 90);
-}
-
-typeEffect();
-
-
-// ==============================
-// SCROLL REVEAL ANIMATION
-// ==============================
-
-const revealElements = document.querySelectorAll(
-    ".section-heading, .about-text, .info-card, " +
-    ".skill-card, .project-card, .timeline-item, " +
-    ".education-card, .achievement-card, .contact-box"
-);
-
-revealElements.forEach(element => {
-    element.classList.add("reveal");
-});
-
-const observer = new IntersectionObserver((entries, observer) => {
-
-    entries.forEach(entry => {
-
-        if (entry.isIntersecting) {
-            entry.target.classList.add("active");
-            observer.unobserve(entry.target);
-        }
-
+    tabs.forEach(function (t, i) {
+        t.addEventListener("click", function () { select(t); });
+        t.addEventListener("keydown", function (e) {
+            if (e.key === "ArrowRight") select(tabs[(i + 1) % tabs.length]);
+            if (e.key === "ArrowLeft") select(tabs[(i + tabs.length - 1) % tabs.length]);
+        });
     });
+})();
 
-}, {
-    threshold: 0.12
-});
+// Typing line
+(function () {
+    var el = document.getElementById("typed");
+    var roles = ["Python developer", "Django developer", "full stack developer"];
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var r = 0, c = roles[0].length, del = true;
+    function tick() {
+        var w = roles[r];
+        if (del) { c--; } else { c++; }
+        el.textContent = w.slice(0, c);
+        var d = del ? 45 : 85;
+        if (!del && c === w.length) { del = true; d = 1800; }
+        else if (del && c === 0) { del = false; r = (r + 1) % roles.length; d = 300; }
+        setTimeout(tick, d);
+    }
+    setTimeout(tick, 2200);
+})();
 
-revealElements.forEach(element => {
-    observer.observe(element);
-});
+// Hero glow follows the pointer
+(function () {
+    var h = document.getElementById("home");
+    h.addEventListener("pointermove", function (e) {
+        var r = h.getBoundingClientRect();
+        h.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        h.style.setProperty("--my", (e.clientY - r.top) + "px");
+    });
+})();
 
+// Copy email
+(function () {
+    var b = document.getElementById("copy"), s = document.getElementById("copied");
+    b.addEventListener("click", function () {
+        var v = b.getAttribute("data-email");
+        function done() { s.textContent = "Email address copied."; setTimeout(function () { s.textContent = ""; }, 2500); }
+        if (navigator.clipboard) { navigator.clipboard.writeText(v).then(done, function () { s.textContent = v; }); }
+        else { s.textContent = v; }
+    });
+})();
 
-// ==============================
-// AUTOMATIC COPYRIGHT YEAR
-// ==============================
+// Reveal sections once
+(function () {
+    if (!("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var els = document.querySelectorAll(".sec .wrap > *");
+    els.forEach(function (e) { e.classList.add("rv"); });
+    var io = new IntersectionObserver(function (en) {
+        en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } });
+    }, { threshold: 0.08 });
+    els.forEach(function (e) { io.observe(e); });
+})();
 
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+document.getElementById("year").textContent = new Date().getFullYear();
